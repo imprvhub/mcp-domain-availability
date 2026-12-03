@@ -8,7 +8,8 @@ license = "MPL-2.0"
 keywords = ["mcp", "model-context-protocol", "domain", "rdap", "whois", "availability"]
 dependencies = [
     "mcp[cli]>=2.2.0",
-    "dnspython>=2.8.0",
+    "dnspython>=2.9.2; python_version >= '3.11'",
+    "dnspython>=2.8.0; python_version < '3.11'",  # 2.9.x dropped 3.10
 ]
 
 [[project.authors]]
