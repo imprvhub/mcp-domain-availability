@@ -1,6 +1,6 @@
 [project]
 name = "mcp-domain-availability"
-version = "0.5.0"
+version = "0.5.1"
 description = "MCP server for checking domain availability across multiple TLDs via RDAP"
 readme = "README.md"
 requires-python = ">=3.10"
